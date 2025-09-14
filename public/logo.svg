@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Krea Text -->
+  <path d="M10 10H20V30H10V10Z" fill="hsl(var(--primary))" />
+  <path d="M10 10L25 20L10 30V10Z" fill="hsl(var(--primary))" fill-opacity="0.8" />
+  <path d="M30 10H40V15H30V10Z" fill="hsl(var(--primary))" />
+  <path d="M30 15H40V20H30V15Z" fill="hsl(var(--primary))" fill-opacity="0.8" />
+  <path d="M30 20H40V30H30V20Z" fill="hsl(var(--primary))" fill-opacity="0.6" />
+  
+  <!-- AI Icon -->
+  <circle cx="55" cy="20" r="8" fill="hsl(var(--primary))" />
+  <path d="M50 15L55 10L60 15L55 20L50 15Z" fill="white" />
+  <path d="M55 20L50 25L55 30L60 25L55 20Z" fill="white" fill-opacity="0.8" />
+  
+  <!-- Krea Text -->
+  <text x="70" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="20" fill="hsl(var(--foreground))" letter-spacing="0.5">Krea</text>
+  <text x="110" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="20" fill="hsl(var(--primary))" letter-spacing="0.5">AI</text>
+</svg>
